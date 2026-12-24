@@ -1,0 +1,183 @@
+{
+  "version": "0.2.2",
+  "tag": "v0.2.2",
+  "name": "CineRaw v0.2.2 (test build)",
+  "publishedAt": "2026-12-23T08:30:15Z",
+  "prerelease": true,
+  "file": "CineRaw-v0.2.2.apk",
+  "size": 2434670,
+  "githubUrl": "https://github.com/black-glass-dev/CineRaw/releases/download/v0.2.2/CineRaw-v0.2.2.apk",
+  "releaseUrl": "https://github.com/black-glass-dev/CineRaw/releases/tag/v0.2.2",
+  "sha256": null,
+  "notes": [
+    {
+      "kind": "text",
+      "text": "Test build. Not yet verified on a device."
+    },
+    {
+      "kind": "blank",
+      "text": ""
+    },
+    {
+      "kind": "bullet",
+      "text": "Package ID: com.cineraw.app"
+    },
+    {
+      "kind": "bullet",
+      "text": "Version: 0.2.2 (versionCode 13)"
+    },
+    {
+      "kind": "bullet",
+      "text": "Commit: 04f9d11"
+    },
+    {
+      "kind": "blank",
+      "text": ""
+    },
+    {
+      "kind": "heading",
+      "text": "What changed in 0.2.2"
+    },
+    {
+      "kind": "blank",
+      "text": ""
+    },
+    {
+      "kind": "bullet",
+      "text": "Natural is ACES tone mapping with highlight recovery. Works in linear light. Near clip, colour is partly desaturated toward luminance (no colour cast from clipped channels). ACES (Stephen Hill’s RRT + ODT fit) keeps 18 % grey at 18 % and display white at white, and is blended 60 % with the input to avoid crushing shadows. A 10 % saturation lift follows."
+    },
+    {
+      "kind": "bullet",
+      "text": "Natural and Camera Colour combine. Natural is applied first, then the chosen Camera Colour look. Both switches are independent."
+    },
+    {
+      "kind": "bullet",
+      "text": "Intensity (0–150 %) scales the whole combined stack."
+    },
+    {
+      "kind": "bullet",
+      "text": "JPEG and last-capture thumbnail only. DNG is never changed. Both switches off gives the flat, edit-ready JPEG."
+    },
+    {
+      "kind": "blank",
+      "text": ""
+    },
+    {
+      "kind": "text",
+      "text": "Install the APK from this release (CineRaw-v0.2.2.apk). Earlier builds stay available in the release list."
+    }
+  ],
+  "history": [
+    {
+      "version": "0.2.2",
+      "tag": "v0.2.2",
+      "name": "CineRaw v0.2.2 (test build)",
+      "date": "2026-12-23T08:30:15Z",
+      "size": null,
+      "file": "CineRaw-v0.2.2.apk",
+      "prerelease": true,
+      "url": "https://github.com/black-glass-dev/CineRaw/releases/download/v0.2.2/CineRaw-v0.2.2.apk",
+      "downloads": 0
+    },
+    {
+      "version": "0.1.8",
+      "tag": "v0.1.8",
+      "name": "CineRaw v0.1.8",
+      "date": "2026-12-22T15:26:55Z",
+      "size": null,
+      "file": "CineRaw-v0.1.8.apk",
+      "prerelease": false,
+      "url": "https://github.com/black-glass-dev/CineRaw/releases/download/v0.1.8/CineRaw-v0.1.8.apk",
+      "downloads": 0
+    },
+    {
+      "version": "0.1.7",
+      "tag": "v0.1.7",
+      "name": "CineRaw v0.1.7",
+      "date": "2026-12-22T14:20:08Z",
+      "size": null,
+      "file": "CineRaw-v0.1.7.apk",
+      "prerelease": false,
+      "url": "https://github.com/black-glass-dev/CineRaw/releases/download/v0.1.7/CineRaw-v0.1.7.apk",
+      "downloads": 0
+    },
+    {
+      "version": "0.1.6",
+      "tag": "v0.1.6",
+      "name": "CineRaw v0.1.6",
+      "date": "2026-12-22T13:46:33Z",
+      "size": null,
+      "file": "CineRaw-v0.1.6.apk",
+      "prerelease": false,
+      "url": "https://github.com/black-glass-dev/CineRaw/releases/download/v0.1.6/CineRaw-v0.1.6.apk",
+      "downloads": 0
+    },
+    {
+      "version": "0.1.5",
+      "tag": "v0.1.5",
+      "name": "CineRaw v0.1.5",
+      "date": "2026-12-22T12:52:43Z",
+      "size": null,
+      "file": "CineRaw-v0.1.5.apk",
+      "prerelease": false,
+      "url": "https://github.com/black-glass-dev/CineRaw/releases/download/v0.1.5/CineRaw-v0.1.5.apk",
+      "downloads": 0
+    },
+    {
+      "version": "0.1.4",
+      "tag": "v0.1.4",
+      "name": "CineRaw v0.1.4",
+      "date": "2026-12-22T12:01:11Z",
+      "size": null,
+      "file": "CineRaw-v0.1.4.apk",
+      "prerelease": false,
+      "url": "https://github.com/black-glass-dev/CineRaw/releases/download/v0.1.4/CineRaw-v0.1.4.apk",
+      "downloads": 0
+    },
+    {
+      "version": "0.1.3",
+      "tag": "v0.1.3",
+      "name": "CineRaw v0.1.3",
+      "date": "2026-12-22T07:10:04Z",
+      "size": null,
+      "file": "CineRaw-v0.1.3.apk",
+      "prerelease": false,
+      "url": "https://github.com/black-glass-dev/CineRaw/releases/download/v0.1.3/CineRaw-v0.1.3.apk",
+      "downloads": 0
+    },
+    {
+      "version": "0.1.2",
+      "tag": "v0.1.2",
+      "name": "CineRaw v0.1.2",
+      "date": "2026-12-22T06:18:02Z",
+      "size": null,
+      "file": "CineRaw-v0.1.2.apk",
+      "prerelease": false,
+      "url": "https://github.com/black-glass-dev/CineRaw/releases/download/v0.1.2/CineRaw-v0.1.2.apk",
+      "downloads": 0
+    },
+    {
+      "version": "0.1.1",
+      "tag": "v0.1.1",
+      "name": "CineRaw v0.1.1",
+      "date": "2026-12-21T16:17:19Z",
+      "size": null,
+      "file": "CineRaw-v0.1.1.apk",
+      "prerelease": false,
+      "url": "https://github.com/black-glass-dev/CineRaw/releases/download/v0.1.1/CineRaw-v0.1.1.apk",
+      "downloads": 0
+    },
+    {
+      "version": "0.1.0",
+      "tag": "v0.1.0",
+      "name": "CineRaw v0.1.0",
+      "date": "2026-12-21T15:45:35Z",
+      "size": null,
+      "file": "CineRaw-v0.1.0.apk",
+      "prerelease": false,
+      "url": "https://github.com/black-glass-dev/CineRaw/releases/download/v0.1.0/CineRaw-v0.1.0.apk",
+      "downloads": 0
+    }
+  ],
+  "syncedAt": "2026-12-23T08:30:15Z"
+}
