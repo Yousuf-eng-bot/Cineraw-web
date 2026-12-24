@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-label="CRAW - Improved">
+  <title>CRAW - Improved</title>
+  <defs>
+    <radialGradient id="g1" gradientUnits="userSpaceOnUse" cx="512" cy="384" r="853.33"><stop offset="0" stop-color="#1D1F25"/><stop offset="0.55" stop-color="#0F1013"/><stop offset="1" stop-color="#060607"/></radialGradient>
+    <linearGradient id="g2" gradientUnits="userSpaceOnUse" x1="-256" y1="117.33" x2="-256" y2="906.67"><stop offset="0" stop-color="#F52E46"/><stop offset="1" stop-color="#C8132C"/></linearGradient>
+    <linearGradient id="g3" gradientUnits="userSpaceOnUse" x1="-256" y1="377.83" x2="-256" y2="646.17"><stop offset="0" stop-color="#FFFFFF"/><stop offset="0.22" stop-color="#FEFEFF"/><stop offset="0.42" stop-color="#F6F7F9"/><stop offset="0.62" stop-color="#E7E9EE"/><stop offset="0.82" stop-color="#D5D8DF"/><stop offset="1" stop-color="#C5C9D2"/></linearGradient>
+    <linearGradient id="g4" gradientUnits="userSpaceOnUse" x1="637.45" y1="511.04" x2="614.23" y2="524.44"><stop offset="0" stop-color="#BE1129"/><stop offset="1" stop-color="#FF4459"/></linearGradient>
+    <linearGradient id="g5" gradientUnits="userSpaceOnUse" x1="628.88" y1="568.06" x2="605.66" y2="554.65"><stop offset="0" stop-color="#BE1129"/><stop offset="1" stop-color="#FF4459"/></linearGradient>
+    <linearGradient id="g6" gradientUnits="userSpaceOnUse" x1="575.21" y1="589.15" x2="575.21" y2="562.34"><stop offset="0" stop-color="#BE1129"/><stop offset="1" stop-color="#FF4459"/></linearGradient>
+    <linearGradient id="g7" gradientUnits="userSpaceOnUse" x1="530.11" y1="553.21" x2="553.33" y2="539.81"><stop offset="0" stop-color="#BE1129"/><stop offset="1" stop-color="#FF4459"/></linearGradient>
+    <linearGradient id="g8" gradientUnits="userSpaceOnUse" x1="538.69" y1="496.19" x2="561.9" y2="509.6"><stop offset="0" stop-color="#BE1129"/><stop offset="1" stop-color="#FF4459"/></linearGradient>
+    <linearGradient id="g9" gradientUnits="userSpaceOnUse" x1="592.35" y1="475.11" x2="592.35" y2="501.91"><stop offset="0" stop-color="#BE1129"/><stop offset="1" stop-color="#FF4459"/></linearGradient>
+  </defs>
+  <path id="background" fill="url(#g1)" d="M0,0L1024,0L1024,1024L0,1024Z"/>
+  <path id="lens_ring_top" fill="url(#g2)" d="M151.75,350.81A394.67,394.67 0 0 1 872.25,350.81L829.72,350.81A356.27,356.27 0 0 0 194.28,350.81Z"/>
+  <path id="lens_ring_bottom" fill="url(#g2)" d="M872.25,673.19A394.67,394.67 0 0 1 151.75,673.19L194.28,673.19A356.27,356.27 0 0 0 829.72,673.19Z"/>
+  <path id="letter_c" fill="url(#g3)" d="M202.36,377.83L256.03,377.83A38.91,48.3 0 0 1 217.12,426.13L202.36,426.13A85.87,85.87 0 0 0 202.36,597.87L256.03,597.87L256.03,646.17L202.36,646.17A134.17,134.17 0 0 1 202.36,377.83Z"/>
+  <path id="letter_r" fill="url(#g3)" d="M274.81,377.83L368.73,377.83A85.87,85.87 0 0 1 418.54,533.65L452.29,646.17L409.23,646.17A21.47,21.47 0 0 1 388.67,630.87L364.28,549.57L325.8,549.57L325.8,646.17L274.81,646.17L274.81,501.27L368.73,501.27A37.57,37.57 0 0 0 368.73,426.13L313.72,426.13A38.91,48.3 0 0 1 274.81,377.83Z"/>
+  <path id="letter_a_top" fill="url(#g3)" d="M524.17,455.76L537.15,412.53A48.69,48.69 0 0 1 630.42,412.53L643.39,455.76A96.87,96.87 0 0 0 524.17,455.76Z"/>
+  <path id="letter_a_left" fill="url(#g3)" d="M491.98,563.07A96.87,96.87 0 0 0 531.76,613.84L522.06,646.17L467.05,646.17Z"/>
+  <path id="letter_a_right" fill="url(#g3)" d="M675.58,563.07L700.51,646.17L645.5,646.17L635.8,613.84A96.87,96.87 0 0 0 675.58,563.07Z"/>
+  <path id="letter_w" fill="url(#g3)" d="M639.17,377.83L691.49,377.83L734.15,520.01A3.22,3.22 0 0 0 740.29,520.09L773.56,419.27A25.17,25.17 0 0 1 797.47,401.98L797.5,401.98A25.17,25.17 0 0 1 821.41,419.27L854.68,520.09A3.22,3.22 0 0 0 860.83,520.01L900.04,389.3A16.1,16.1 0 0 1 915.46,377.83L955.81,377.83L875.3,646.17L860.83,646.17A21.47,21.47 0 0 1 840.44,631.43L800.03,508.99A2.68,2.68 0 0 0 794.94,508.99L754.53,631.43A21.47,21.47 0 0 1 734.15,646.17L719.67,646.17Z"/>
+  <path id="blade_1" fill="url(#g4)" d="M606.49,511.04L668.4,511.04A87.21,87.21 0 0 1 650.85,587.87Z"/>
+  <path id="blade_2" fill="url(#g5)" d="M613.4,541.25L644.35,594.87A87.21,87.21 0 0 1 569.04,618.08Z"/>
+  <path id="blade_3" fill="url(#g6)" d="M590.69,562.34L559.73,615.95A87.21,87.21 0 0 1 501.97,562.34Z"/>
+  <path id="blade_4" fill="url(#g7)" d="M561.07,553.21L499.16,553.21A87.21,87.21 0 0 1 516.71,476.38Z"/>
+  <path id="blade_5" fill="url(#g8)" d="M554.16,523L523.21,469.38A87.21,87.21 0 0 1 598.52,446.17Z"/>
+  <path id="blade_6" fill="url(#g9)" d="M576.87,501.91L607.83,448.3A87.21,87.21 0 0 1 665.59,501.91Z"/>
+</svg>

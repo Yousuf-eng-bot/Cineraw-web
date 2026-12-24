@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="108" height="108" viewBox="0 0 108 108" role="img" aria-label="CRAW - Improved adaptive background">
+  <title>CRAW - Improved adaptive background</title>
+  <defs>
+    <radialGradient id="g1" gradientUnits="userSpaceOnUse" cx="54" cy="45" r="60"><stop offset="0" stop-color="#1D1F25"/><stop offset="0.55" stop-color="#0F1013"/><stop offset="1" stop-color="#060607"/></radialGradient>
+  </defs>
+  <path id="background" fill="url(#g1)" d="M0,0L108,0L108,108L0,108Z"/>
+</svg>

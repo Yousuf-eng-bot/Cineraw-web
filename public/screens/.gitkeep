@@ -1,0 +1,3 @@
+Drop real CineRaw screenshots here (jpg/jpeg/png/webp).
+The gallery on the site picks them up automatically on the next build —
+see src/components/Screenshots.tsx.

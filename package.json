@@ -1,0 +1,28 @@
+{
+  "name": "cineraw-web",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CineRaw — official download site for the RAW camera for Android.",
+  "scripts": {
+    "sync": "node scripts/sync-release.mjs",
+    "predev": "node scripts/sync-release.mjs",
+    "dev": "next dev -H 0.0.0.0 -p 3000",
+    "prebuild": "node scripts/sync-release.mjs",
+    "build": "next build",
+    "start": "next start -H 0.0.0.0 -p 3000",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "framer-motion": "^15.0.3",
+    "geist": "^1.4.2",
+    "next": "^15.5.7",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "typescript": "^5.7.0"
+  }
+}
